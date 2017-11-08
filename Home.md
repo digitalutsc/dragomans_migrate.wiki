@@ -31,7 +31,7 @@ We also represent complex relationships between content types (represented as co
 
 ## Linked Data
 
-We are in the process of building out an RDF-based ontology that will be used model the nodes to classes and predicates. 
+We are in the process of building out an RDF-based ontology that will be used map Drupal bundles to classes and predicates. 
 
 Dragomans Ontology: https://github.com/digitalutsc/dragomans_ontology
 
