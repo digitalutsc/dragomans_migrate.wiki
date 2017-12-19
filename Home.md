@@ -1,5 +1,7 @@
 ## Introduction
 
+Dragomans Installation/Migration Procedure: https://docs.google.com/document/d/189zBqtutmSDxLJ__uIVtF0aYvZqEL8tgRN8b4doCWQ8/
+
 There are three types of objects (represented as content types):
 
 - Documents
